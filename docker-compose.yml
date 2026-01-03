@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_NAME=Demo Dashboard API
+      - API_VERSION=1.0.0
+      - DEBUG=false
+    restart: unless-stopped
